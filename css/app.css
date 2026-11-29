@@ -201,6 +201,7 @@ input[type="color"] { width: 46px; height: 32px; padding: 2px; border: 1.5px sol
 .shelf-empty p:first-child { font-weight: 700; font-size: 17px; }
 .home-foot { max-width: 1120px; margin: 48px auto 0; color: var(--ink-3); font-size: 13px; }
 .home-foot p { max-width: 70ch; }
+.preview-note { padding: 10px 14px; border: 2px solid var(--ink); background: #fffbea; color: var(--ink); font-weight: 600; }
 
 @media (max-width: 760px) {
   .hero-page { grid-template-columns: 1fr; }

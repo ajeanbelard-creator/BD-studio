@@ -34,6 +34,7 @@ export async function renderHome(root, { onOpen }) {
   shelf.append(grid);
   root.append(hero, shelf,
     el('footer', { class: 'home-foot' },
+      window.BD_PREVIEW ? el('p', { class: 'preview-note' }, 'Aperçu dans Claude : les exports (PDF, images, sauvegarde) et l\'enregistrement durable fonctionnent dans la version mise en ligne de BD Studio, pas dans cet aperçu.') : null,
       el('p', {}, 'Tes BD sont enregistrées dans ce navigateur, sur cet appareil, et l\'appli fonctionne même sans connexion. Pense à exporter une sauvegarde de temps en temps.')));
 
   async function fill() {
